@@ -6,7 +6,7 @@ import Foundation
 enum SharedStore {
     // ⚠️ Replace with your own App Group ID (must match Xcode exactly,
     // e.g. "group.com.yourname.snoozi") — see setup steps.
-    static let appGroupID = "group.com.amogh.snoozi"
+    static let appGroupID = "group.com.yourname.snoozi"
 
     private enum Keys {
         static let count = "snoozi.count"
