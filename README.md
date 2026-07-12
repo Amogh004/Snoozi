@@ -51,11 +51,3 @@ SnooziWidget/               Widget extension target
 2. Both the `Snoozi` and `SnooziWidgetExtension` targets need the **same App Group** enabled under Signing & Capabilities — update `SharedStore.appGroupID` to match your own group identifier
 3. Build and run the `Snoozi` scheme
 4. To add the widget: long-press your Home Screen → **+** → search "Snoozi"
-
-## Inspiration
-
-Built after seeing [Girgetto's Snoozi](https://github.com/Girgetto/snoozi) — a fun numpad-based take on the same idea. This version leans further into the "boring on purpose" philosophy: no numbers, no aiming, just tap and drift off.
-
-## License
-
-Personal project — no license specified yet.
